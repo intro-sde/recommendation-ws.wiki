@@ -7,7 +7,8 @@ Success Response:
 Code: `200 `
 Content: 
 ```json
-[ {
+[ 
+ {
   "id" : "107",
   "values" : {
     "itemId" : "107",
