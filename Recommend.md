@@ -20,7 +20,7 @@ Content:
     "to" : "2019-07-07T21:59:59Z",
     "type" : "activity"
   }
-}, {
+ }, {
   "id" : "102",
   "values" : {
     "itemId" : "102",
@@ -33,7 +33,7 @@ Content:
     "to" : "2019-07-07T21:59:59Z",
     "type" : "activity"
   }
-}, {
+ }, {
   "id" : "106",
   "values" : {
     "itemId" : "106",
@@ -46,7 +46,7 @@ Content:
     "to" : "2019-07-07T21:59:59Z",
     "type" : "activity"
   }
-}, {
+ }, {
   "id" : "101",
   "values" : {
     "itemId" : "101",
@@ -59,7 +59,7 @@ Content:
     "to" : "2019-07-07T21:59:59Z",
     "type" : "activity"
   }
-}, {
+ }, {
   "id" : "109",
   "values" : {
     "itemId" : "109",
@@ -72,5 +72,6 @@ Content:
     "to" : "2019-07-07T21:59:59Z",
     "type" : "activity"
   }
-} ]
+ } 
+]
 ```
